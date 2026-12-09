@@ -255,6 +255,10 @@ body {
     font-weight: 700;
 }
 
+.pricing-card-featured {
+    border: 1px solid var(--color-accent);
+}
+
 .pricing-price span {
     color: var(--color-muted);
     font-size: 0.75rem;
