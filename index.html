@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Software | Soluciones Inteligentes</title>
+</head>
+
+<body>
+    <header id="home" class="container">
+        <nav class="navbar navbar-expand-md py-2" aria-label="Main navigation">
+            <a class="navbar-brand mb-0 text-accent text-decoration-none fs-5 fw-bold" href="#">Software</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation"
+                aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-md-end" id="mainNavigation">
+                <ul class="navbar-nav nav-links gap-md-4">
+                    <li class="nav-item"><a class="nav-link py-0 active" aria-current="page" href="#inicio">Home</a></li>
+                    <li class="nav-item"><a class="nav-link py-0" href="#sobre-nosotros">Sobre Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link py-0" href="#como-funciona">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link py-0" href="#testimonios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link py-0" href="#precios">Precios</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container-fluid px-4 px-md-5">
+        <section id="inicio"
+            class="hero container d-flex flex-column align-items-center justify-content-center text-center py-5"
+            aria-labelledby="hero-title">
+            <h1 id="hero-title" class="hero-title mb-0">
+                <span class="d-block"><span class="text-accent">Soluciones</span> Inteligentes para <span class="text-accent">Hacer
+                        Crecer</span></span>
+                <span class="d-block">Tu Negocio en Línea</span>
+            </h1>
+            <p class="hero-description pt-3">
+                Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+                ayudamos a lanzar software confiable.
+            </p>
+            <form class="signup-form d-flex align-items-center p-1 rounded-pill" action="#" method="get">
+                <label class="visually-hidden" for="email">Email address</label>
+                <input class="form-control signup-input bg-transparent border-0 text-white px-3 py-0" id="email" name="email" type="email"
+                    placeholder="ejemplo@gmail.com" required>
+                <button class="btn signup-button flex-shrink-0 rounded-pill border-0 px-4 py-2" type="submit">Suscribirse</button>
+            </form>
+        </section>
+
+        <section id="sobre-nosotros" class="container py-5" aria-labelledby="about-title">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-12 col-md-6">
+                    <span class="section-label badge rounded-pill bg-surface text-accent px-3 py-2">Sobre Nosotros</span>
+                    <h2 id="about-title" class="section-title mt-3 mb-2">
+                        El mejor lugar para auditar tu software
+                    </h2>
+                    <p class="section-description mb-4">
+                        Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                        vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                        concretos para corregir.
+                    </p>
+                    <a class="btn learn-more-button rounded-pill d-inline-flex align-items-center gap-3 border-0"
+                        href="#como-funciona">
+                        Conoce más
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none">
+                            <path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6">
+                    <img class="img-fluid w-100 rounded-5" src="./assets/img/img.avif"
+                        alt="Software developer working at a computer in a dimly lit room">
+                </div>
+            </div>
+        </section>
+
+        <section id="como-funciona" class="container py-5" aria-labelledby="support-title">
+            <div class="row align-items-start g-4 g-lg-5">
+                <div class="col-12 col-md-6">
+                    <span class="section-label badge rounded-pill bg-surface text-accent px-3 py-2">Cómo funciona</span>
+                    <h2 id="support-title" class="section-title mt-3 mb-4">
+                        Acompañamos a equipos<br class="d-none d-lg-inline"> en toda Latinoamérica
+                    </h2>
+                    <p class="section-description mb-0">
+                        Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                        mientras crecen.
+                    </p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="feature-list d-flex flex-column gap-4">
+                        <article class="feature-item d-flex align-items-start gap-3">
+                            <span class="feature-icon d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-accent" aria-hidden="true">
+                                <img src="./assets/icons/health-svgrepo-com.svg" width="22" height="22" alt="">
+                            </span>
+                            <div>
+                                <h3 class="feature-title fw-bold">Publicación</h3>
+                                <p class="feature-description mb-0">Planea, revisa y publica cada versión con controles
+                                    de calidad
+                                    automáticos.</p>
+                            </div>
+                        </article>
+                        <article class="feature-item d-flex align-items-start gap-3">
+                            <span class="feature-icon d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-accent" aria-hidden="true">
+                                <img src="./assets/icons/data-svgrepo-com.svg" width="22" height="22" alt="">
+                            </span>
+                            <div>
+                                <h3 class="feature-title fw-bold">Analítica </h3>
+                                <p class="feature-description mb-0">Mide el rendimiento de tu aplicación y recibe
+                                    reportes fáciles de entender.</p>
+                            </div>
+                        </article>
+                        <article class="feature-item d-flex align-items-start gap-3">
+                            <span class="feature-icon d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-accent" aria-hidden="true">
+                                <img src="./assets/icons/couple-svgrepo-com.svg" width="22" height="22" alt="">
+                            </span>
+                            <div>
+                                <h3 class="feature-title fw-bold">Acompañamiento</h3>
+                                <p class="feature-description mb-0">Un auditor asignado resuelve tus dudas y revisa
+                                    contigo cada
+                                    hallazgo.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container py-5" aria-label="Preguntas frecuentes y contacto">
+            <h2 class="visually-hidden">Preguntas frecuentes</h2>
+            <div class="row align-items-center g-5">
+                <div class="col-12 col-md-6">
+                    <div class="accordion faq-accordion" id="faqAccordion">
+                        <div class="accordion-item border-0 border-top border-secondary-subtle bg-transparent">
+                            <h3 class="accordion-header" id="pregunta-uno">
+                                <button class="accordion-button collapsed px-1 py-3 bg-transparent text-white shadow-none" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#respuesta-uno" aria-expanded="false"
+                                    aria-controls="respuesta-uno">
+                                    ¿Cómo me registro en el servicio?
+                                </button>
+                            </h3>
+                            <div id="respuesta-uno" class="accordion-collapse collapse"
+                                aria-labelledby="pregunta-uno" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body px-1 pe-5 pb-3">
+                                    Déjanos tu correo y un asesor te contactará en
+                                    menos de 24 horas.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 border-top border-secondary-subtle bg-transparent">
+                            <h3 class="accordion-header" id="pregunta-dos">
+                                <button class="accordion-button collapsed px-1 py-3 bg-transparent text-white shadow-none" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#respuesta-dos" aria-expanded="false"
+                                    aria-controls="respuesta-dos">
+                                    ¿Qué debo preparar antes de empezar?
+                                </button>
+                            </h3>
+                            <div id="respuesta-dos" class="accordion-collapse collapse"
+                                aria-labelledby="pregunta-dos" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body px-1 pe-5 pb-3">
+                                    Acceso de lectura a tu repositorio y una breve
+                                    descripción de tu producto.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 border-top border-bottom border-secondary-subtle bg-transparent">
+                            <h3 class="accordion-header" id="pregunta-tres">
+                                <button class="accordion-button collapsed px-1 py-3 bg-transparent text-white shadow-none" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#respuesta-tres" aria-expanded="false"
+                                    aria-controls="respuesta-tres">
+                                    ¿Mi empresa necesita un equipo técnico propio?
+                                </button>
+                            </h3>
+                            <div id="respuesta-tres" class="accordion-collapse collapse"
+                                aria-labelledby="pregunta-tres" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body px-1 pe-5 pb-3">
+                                    No. Nuestro reporte está pensado
+                                    para que cualquier persona del negocio entienda las prioridades.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="faq-contact">
+                        <h2 class="faq-contact-title mb-2 fs-4 fw-bold">¿Cómo podemos ayudarte?</h2>
+                        <p class="faq-contact-description mb-3">
+                            Suscríbete a nuestro boletín y recibe novedades
+                            sobre seguridad y buenas prácticas.
+                        </p>
+                        <form class="contact-form d-flex align-items-center p-1 rounded-pill" action="#" method="get">
+                            <label class="visually-hidden" for="contact-email">Correo electrónico</label>
+                            <input class="form-control contact-input bg-transparent border-0 text-white px-3 py-0" id="contact-email" name="contact-email"
+                                type="email" placeholder="ejemplo@gmail.com" required>
+                            <button class="btn contact-button rounded-pill flex-shrink-0 px-3 py-2 text-nowrap" type="submit">Suscribirme</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="testimonios" class="testimonials-section py-5 px-4" aria-labelledby="testimonials-title">
+      <div class="testimonial-content container">
+        <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-2">
+            <div>
+                <span class="section-label badge rounded-pill bg-surface text-accent px-3 py-2">Testimonios</span>
+                <h2 id="testimonials-title" class="section-title mt-3">Lo que dicen nuestros clientes</h2>
+            </div>
+            <nav class="d-flex gap-3" aria-label="Navegar testimonios">
+                <a class="d-flex align-items-center justify-content-center rounded-circle bg-surface text-muted-custom p-2 text-decoration-none" href="#testimonial-1" aria-label="Testimonio anterior">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
+                        <path d="M19 12H5m7 7-7-7 7-7" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a class="d-flex align-items-center justify-content-center rounded-circle bg-accent text-on-accent p-2 text-decoration-none" href="#testimonial-3" aria-label="Siguiente testimonio">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
+                        <path d="M5 12h14m-7-7 7 7-7 7" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </nav>
+        </div>
+        <div class="testimonial-list d-flex gap-3 overflow-x-scroll py-1 px-1 pb-3" tabindex="0" role="region" aria-label="Testimonios de clientes">
+            <article id="testimonial-1" class="testimonial-card testimonial-card-highlight flex-shrink-0 p-4 rounded-3 bg-accent text-on-accent">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <img class="rounded-circle object-fit-cover" src="./assets/img/foto1.jpg" width="44" height="44" alt="">
+                    <div>
+                        <h3 class="mb-1 fs-6 fw-semibold">Amelia Joseph</h3>
+                        <p class="mb-0">Gerente de operaciones</p>
+                    </div>
+                </div>
+                <p class="testimonial-quote mb-0">Encontraron en una semana problemas que
+                    llevábamos meses sin ver. El reporte fue clarísimo.</p>
+            </article>
+            <article id="testimonial-2" class="testimonial-card flex-shrink-0 p-4 rounded-3 bg-surface">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <img class="rounded-circle object-fit-cover" src="./assets/img/foto2.jpg" width="44" height="44" alt="">
+                    <div>
+                        <h3 class="mb-1 fs-6 fw-semibold">Jacobo Restrepo</h3>
+                        <p class="mb-0">CTO</p>
+                    </div>
+                </div>
+                <p class="testimonial-quote mb-0">Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                    Ahora auditamos cada trimestre.</p>
+            </article>
+            <article id="testimonial-3" class="testimonial-card flex-shrink-0 p-4 rounded-3 bg-surface">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <img class="rounded-circle object-fit-cover" src="./assets/img/foto3.jpg" width="44" height="44" alt="">
+                    <div>
+                        <h3 class="mb-1 fs-6 fw-semibold">Mariana Quintero</h3>
+                        <p class="mb-0">Líder de producto</p>
+                    </div>
+                </div>
+                <p class="testimonial-quote mb-0">Por fin un reporte técnico que todo el equipo
+                    entiende. Las prioridades quedaron claras desde el día uno.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="precios" class="container py-5" aria-labelledby="pricing-title">
+        <div class="mb-4">
+            <span class="section-label badge rounded-pill bg-surface text-accent px-3 py-2">Precios</span>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="col">
+                <article class="pricing-card h-100 p-4 rounded-3 bg-surface">
+                    <h3 class="mb-3 fs-6 fw-semibold">Revisión básica</h3>
+                    <p class="pricing-price mb-2">$49 <span>USD</span></p>
+                    <ul class="d-grid gap-2 mb-0 ps-3">
+                        <li>Revisión general</li>
+                        <li>Resumen de los hallazgos</li>
+                        <li>Recomendaciones iniciales</li>
+                    </ul>
+                </article>
+            </div>
+            <div class="col">
+                <article class="pricing-card h-100 p-4 rounded-3 bg-surface">
+                    <h3 class="mb-3 fs-6 fw-semibold">Revisión estándar</h3>
+                    <p class="pricing-price mb-2">$99 <span>USD</span></p>
+                    <ul class="d-grid gap-2 mb-0 ps-3">
+                        <li>Revisión de las partes principales</li>
+                        <li>Reporte con prioridades</li>
+                        <li>Reunión para resolver dudas</li>
+                    </ul>
+                </article>
+            </div>
+            <div class="col">
+                <article class="pricing-card h-100 p-4 rounded-3 bg-surface">
+                    <h3 class="mb-3 fs-6 fw-semibold">Revisión completa</h3>
+                    <p class="pricing-price mb-2">$179 <span>USD</span></p>
+                    <ul class="d-grid gap-2 mb-0 ps-3">
+                        <li>Revisión detallada</li>
+                        <li>Reporte con pasos a seguir</li>
+                        <li>Acompañamiento para empezar</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer py-3 px-4 bg-footer">
+        <div class="footer-inner container d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-2 gap-sm-4">
+            <p class="mb-0">© 2026 Valhalla. Todos los derechos reservados.</p>
+
+            <a href="#home">Volver arriba ↑</a>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
